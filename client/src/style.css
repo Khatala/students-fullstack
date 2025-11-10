@@ -1,0 +1,237 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #0a0a0a;
+  color: #00f0ff;
+}
+
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.form-container {
+  background-color: #111;
+  border: 2px solid #00f0ff;
+  padding: 30px;
+  border-radius: 10px;
+  width: 350px;
+  text-align: center;
+}
+
+input {
+  width: 94%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #00f0ff;
+  background-color: #111;
+  color: #00f0ff;
+}
+
+input:focus {
+  outline: none;
+  border-color: #00a5ff;
+}
+.form-container button {
+  width: 100%;
+  background-color: #00f0ff;
+  color: #0a0a0a;
+  border: none;
+  padding: 10px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 10px;
+  transition: opacity 0.2s;
+}
+
+.form-container button:hover {
+  opacity: 0.8;
+}
+
+.form-container button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.form-container .link {
+  color: #00f0ff;
+  cursor: pointer;
+  text-decoration: underline;
+  transition: opacity 0.2s;
+}
+
+.form-container .link:hover {
+  opacity: 0.7;
+}
+
+
+
+button.primary {
+  background-color: #00f0ff;
+  color: #0a0a0a;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+button.secondary {
+  background-color: #111;
+  color: #00f0ff;
+  border: 1px solid #00f0ff;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+button.small {
+  padding: 5px 10px;
+  font-size: 0.9rem;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+.students-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.students-table th, .students-table td {
+  border: 1px solid #00f0ff;
+  padding: 10px;
+  text-align: left;
+}
+
+.students-table th {
+  background-color: #111;
+}
+
+.students-table tr:nth-child(even) {
+  background-color: #1a1a1a;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.75);
+  z-index: 999;
+}
+
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #111;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid #00f0ff;
+  z-index: 1000;
+  width: 400px;
+  text-align: center;
+}
+/* Action buttons */
+.icon-button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  margin: 0 5px;
+  font-size: 1.1rem;
+}
+
+.icon-button.edit {
+  color: #00f0ff;
+}
+
+.icon-button.delete {
+  color: #ff3c3c; /* danger red */
+}
+
+.icon-button:hover {
+  opacity: 0.8;
+}
+.dashboard-container {
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.header-actions button {
+  margin-left: 10px;
+}
+
+.search-bar {
+  position: relative;
+  margin-bottom: 15px;
+}
+
+.search-bar input {
+  width: 95%;
+  padding: 8px 12px;
+  padding-right: 35px; /* space for the icon */
+  border-radius: 6px;
+  border: 1px solid #00f0ff;
+  background-color: #111;
+  color: #00f0ff;
+}
+
+.search-bar input:focus {
+  outline: none;
+  border-color: #00a5ff;
+}
+
+.search-bar .search-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #00f0ff;
+  font-size: 1rem;
+  pointer-events: none; /* so clicks go to input */
+}
+
+
+.stats {
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.students-table tr:hover {
+  background-color: #222;
+}
+
+.password-strength {
+  margin: 5px 0 10px;
+  font-weight: bold;
+}
+
+.password-strength.weak {
+  color: #ff3c3c; /* red */
+}
+
+.password-strength.medium {
+  color: #ffd700; /* yellow */
+}
+
+.password-strength.strong {
+  color: #00ff7f; /* green */
+}
